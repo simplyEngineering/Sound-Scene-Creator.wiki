@@ -1,1 +1,0 @@
-<img width="1920" height="1283" alt="NAT_ALP9359" src="https://github.com/user-attachments/assets/b26a4323-09ca-487c-bb56-e238d628499e" />

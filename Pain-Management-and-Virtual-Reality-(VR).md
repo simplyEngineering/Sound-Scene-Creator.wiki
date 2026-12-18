@@ -27,3 +27,16 @@ It is essential therefore that limitations be assessed on an individual basis an
 Auditory Localisation Error (ALE) is the angular discrepancy between the location perceived by the patient and the true location of a sound source. The SSC establishes this automatically by presenting the patient (equipped with headphones plus head-tracking device) with a sequence of Ambisonic sound sources at random angular positions to which the patient responds by facing the sound.  At the conclusion of a test sequence (e.g. 10 – 25 samples) the data is logged and reports created. (See samples [here](https://impressions.today/ssc/resources/logSSC_4627.log) and [here](https://impressions.today/ssc/resources/currentSession.xlsx.4627.xlsx)).  Having acquired this data, operating parameters for ongoing therapy can be tailored on an individual basis.
 <img width="2000" alt="SSC_System 2" src="https://github.com/user-attachments/assets/2edebf2d-8d66-4016-9f30-2167da8c7fff" />
 
+**Ambisonic Sound for therapy**
+
+This is an area for future development activities where the complex Sound Scenes will be designed and implemented.  Almost exclusively a software activity.
+
+Comments (in no order of importance)
+
+    1. Cost of implementation is very low.  No expensive optics or display devices are involved.  In a therapeutic environment where a laptop is likely to be available, the only purchased items are consumer grade headphones, a simple head tracking device, patient controller and networking hardware.
+    2. Low costs = wider patient availability
+    3. The therapy would be available to sighted as well as unsighted patients.
+    4. The head-wearable (headphones or ear buds) is very light and avoids the bulk,weight and discomfort of VR headsets.
+    5. Hygiene issues arising from shared VR devices may be avoided by personalised or patient-owned headphones or ear buds.
+    6. Sound sources (e.g. MP3 files) may be patient-supplied and therefore unlimited in scope.  No licensed components involved.
+    7. Can align with NHS strategic goal to move care to the community.

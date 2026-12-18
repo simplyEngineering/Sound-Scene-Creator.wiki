@@ -1,1 +1,0 @@
-This WiKi contains all non-technical aspects of the Sound-Scene-Creator project including history, references to documents, 3rd party involvements and experiences with the '**NHS Innovation**' network.

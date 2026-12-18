@@ -33,7 +33,9 @@ This is an area for future development activities where the complex Sound Scenes
 
 Comments (in no order of importance)
 
-    1. Cost of implementation is very low.  No expensive optics or display devices are involved.  In a therapeutic environment where a laptop is likely to be available, the only purchased items are consumer grade headphones, a simple head tracking device, patient controller and networking hardware.
+    1. Cost of implementation is very low.  No expensive optics or display devices are involved.  
+       In a therapeutic environment where a laptop is likely to be available, 
+       the only purchased items are consumer grade headphones, a simple head tracking device, patient controller and networking hardware.
     2. Low costs = wider patient availability
     3. The therapy would be available to sighted as well as unsighted patients.
     4. The head-wearable (headphones or ear buds) is very light and avoids the bulk,weight and discomfort of VR headsets.

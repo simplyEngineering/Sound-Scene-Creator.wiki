@@ -38,5 +38,6 @@ Comments (in no order of importance)
     3. The therapy would be available to sighted as well as unsighted patients.
     4. The head-wearable (headphones or ear buds) is very light and avoids the bulk,weight and discomfort of VR headsets.
     5. Hygiene issues arising from shared VR devices may be avoided by personalised or patient-owned headphones or ear buds.
-    6. Sound sources (e.g. MP3 files) may be patient-supplied and therefore unlimited in scope.  No licensed components involved.
-    7. Can align with NHS strategic goal to move care to the community.
+    6. Sound sources (e.g. MP3 files) may be patient-supplied and therefore unlimited in scope.  
+    7. No licensed components involved.
+    8. Can align with NHS strategic goal to move care to the community.

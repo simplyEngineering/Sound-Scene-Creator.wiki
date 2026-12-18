@@ -1,6 +1,6 @@
 In summary, virtual reality (VR) in a pain rehab setting manipulates how the brain processes, perceives, and prioritises pain signals. VR as exemplified by the [CUREO](https://cureosity.com/) system, trialled at the [TSDFT](https://www.bbc.co.uk/news/articles/cnvmgvj4v08o) in 2025, works by saturating cognitive and attentional resources, blocking out physical real-world environmental triggers and stressors thus leaving the brain with fewer neural pathways to process pain. This effect is enhanced by patient interactions with and navigations through virtual environments using handheld controllers. Scenario options are available to patients to suit their individual preferences and therapeutic objectives.
 
-## An Alternative
+**An Alternative**
 
 Self-evidently, the blind and significantly sight-impaired are excluded as candidates for this therapy.  For the blind, hearing serves as a primary tool for spatial awareness, safe navigation, and daily communication. Research has shown that people who are born blind or become blind early in life often have a more nuanced sense of hearing, especially when it comes to musical abilities and tracking moving objects in space. 
 
@@ -25,3 +25,6 @@ It is essential therefore that limitations be assessed on an individual basis an
 **Current SSC Capabilities**
 
 Auditory Localisation Error (ALE) is the angular discrepancy between the location perceived by the patient and the true location of a sound source. The SSC establishes this automatically by presenting the patient (equipped with headphones plus head-tracking device) with a sequence of Ambisonic sound sources at random angular positions to which the patient responds by facing the sound.  At the conclusion of a test sequence (e.g. 10 – 25 samples) the data is logged and reports created. (See samples [here](https://impressions.today/ssc/resources/logSSC_4627.log) and [here](https://impressions.today/ssc/resources/currentSession.xlsx.4627.xlsx)).  Having acquired this data, operating parameters for ongoing therapy can be tailored on an individual basis.
+
+![alt](url)
+<img width="2000" height="1414" alt="SSC_System 2" src="https://github.com/user-attachments/assets/2edebf2d-8d66-4016-9f30-2167da8c7fff" />

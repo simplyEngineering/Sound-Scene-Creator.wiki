@@ -31,7 +31,7 @@ Auditory Localisation Error (ALE) is the angular discrepancy between the locatio
 
 This is an area for future development activities where the complex Sound Scenes will be designed and implemented.  Almost exclusively a software activity.
 
-Comments (in no order of importance)
+Observations (in no order of importance)
 
     1. Cost of implementation is very low.  No expensive optics or display devices are involved.  
        In a therapeutic environment where a laptop is likely to be available, 

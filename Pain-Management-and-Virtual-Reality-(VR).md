@@ -35,11 +35,14 @@ Comments (in no order of importance)
 
     1. Cost of implementation is very low.  No expensive optics or display devices are involved.  
        In a therapeutic environment where a laptop is likely to be available, 
-       the only purchased items are consumer grade headphones, a simple head tracking device, patient controller and networking hardware.
+       the only purchased items are consumer grade headphones, a simple head tracking device, 
+       patient controller and networking hardware.
     2. Low costs = wider patient availability
     3. The therapy would be available to sighted as well as unsighted patients.
-    4. The head-wearable (headphones or ear buds) is very light and avoids the bulk,weight and discomfort of VR headsets.
-    5. Hygiene issues arising from shared VR devices may be avoided by personalised or patient-owned headphones or ear buds.
+    4. The head-wearable (headphones or ear buds) is very light and avoids the bulk,weight and 
+       discomfort of VR headsets.
+    5. Hygiene issues arising from shared VR devices may be avoided by personalised or 
+       patient-owned headphones or ear buds.
     6. Sound sources (e.g. MP3 files) may be patient-supplied and therefore unlimited in scope.  
     7. No licensed components involved.
     8. Can align with NHS strategic goal to move care to the community.

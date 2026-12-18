@@ -14,4 +14,10 @@ Fortunately, as part of the recent 5-year EU funded research programme [SONICOM]
 
 Samples of Ambisonic Sound can be heard [here](https://impressions.today/ssc/resources/julia2.mp3) (with one moving sound source) and [here](https://impressions.today/ssc/resources/choro1.mp3) (with one moving and one static sound source) which should be listened-to using good quality headphones or earbuds (not loudspeakers).  They have no intended or intrinsic therapeutic value and each consists of a voice narrating a story composited over some classical guitar music.  The stories and music themselves are not important, only their apparent position in space.
 
+**Ambisonic Sound for assessment**
 
+An individual’s perceptual ability to localise sound sources (identify where in space they are located) is neither predictable or directly measurable, being determined by many unique physical and neurological variables.
+
+Attempting to ‘saturate’ the patients’ cognitive and attentional resources (as in ‘conventional’ VR) during therapy is therefore likely to be counter-productive if the limitations of these resources are not known and  over-extended.  Patient Irritation, frustration and loss of confidence would probably ensue!
+
+It is essential therefore that limitations be assessed on an individual basis and that they be accounted for throughout treatment (it is likely they will change over time).  The purpose of using Ambisonic Sound during the assessment phase is to establish the limits of the patients’ capability needed in order to make a mental map of the surroundings, gauge distances and navigate around obstacles.  This is the current status of the project (here referred to by the acronym **SSC**)

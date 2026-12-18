@@ -26,5 +26,5 @@ It is essential therefore that limitations be assessed on an individual basis an
 
 Auditory Localisation Error (ALE) is the angular discrepancy between the location perceived by the patient and the true location of a sound source. The SSC establishes this automatically by presenting the patient (equipped with headphones plus head-tracking device) with a sequence of Ambisonic sound sources at random angular positions to which the patient responds by facing the sound.  At the conclusion of a test sequence (e.g. 10 – 25 samples) the data is logged and reports created. (See samples [here](https://impressions.today/ssc/resources/logSSC_4627.log) and [here](https://impressions.today/ssc/resources/currentSession.xlsx.4627.xlsx)).  Having acquired this data, operating parameters for ongoing therapy can be tailored on an individual basis.
 
-![alt](url)
+!(url)
 <img width="2000" alt="SSC_System 2" src="https://github.com/user-attachments/assets/2edebf2d-8d66-4016-9f30-2167da8c7fff" />

@@ -6,5 +6,12 @@ Self-evidently, the blind and significantly sight-impaired are excluded as candi
 
 Thus, where sight is not available as a cognitive or attentional resource, sound would become an effective sensory alternative through the brain’s natural neuroplasticity. To succeed in saturating such a sophisticated hearing system will require the creation of complex attention-demanding sound scenes involving the discrimination of, locating and tracking of multiple static or moving sound sources, navigating through a virtual soundscape and/or responding to system or therapist created tasks. Such capabilities are available with the aid of Ambisonic Sound.
 
+**Ambisonic Sound**
+
+Ambisonic sound is a sound format that captures audio from all directions including in the vertical plane and was developed in the UK in the 1970’s by the National Research Development Corporation. Until the last decade or so, its technical advantages have been outweighed by difficulties of implementation, only now being resolved through the availability of digital signal processing devices and powerful but low cost computers. Commercial operators in the consumer entertainment field include Google/Alphabet, Meta and Apple but naturally, their IPR is closely guarded.
+
+Fortunately, as part of the recent 5-year EU funded research programme [SONICOM](https://www.sonicom.eu/), software tools and datasets have become freely available which can be used to render this sound format from standard audio files (MP3, WAV etc.) or in real time from a microphone source. This software forms part of the core functionality of the proposed SSC project which also incorporates an operator/clinician Graphical User interface (GUI) providing control, configuration, monitoring and logging facilities.
+
+Samples of Ambisonic Sound can be heard [here](https://impressions.today/ssc/resources/julia2.mp3) (with one moving sound source) and [here](https://impressions.today/ssc/resources/choro1.mp3) (with one moving and one static sound source) which should be listened-to using good quality headphones or earbuds (not loudspeakers).  They have no intended or intrinsic therapeutic value and each consists of a voice narrating a story composited over some classical guitar music.  The stories and music themselves are not important, only their apparent position in space.
 
 
